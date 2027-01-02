@@ -58,11 +58,11 @@
     "@intlify/utils": "catalog:"
   },
   "peerDependencies": {
-    "hono": "^4.0.0"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "hono": "^4.10.6",
+    "hono": "^5.0.0",
     "publint": "catalog:",
     "srvx": "catalog:",
     "typedoc": "catalog:",
